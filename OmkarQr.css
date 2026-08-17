@@ -203,6 +203,16 @@ box-shadow:0 0 15px rgba(255,165,0,0.6),
 
 .email{background:#c0392b;}
 
+.paypal{background:#003087;}
+
+.reddit{background:#ff4500;}
+
+.pinterest{background:#e60023;}
+
+.twitch{background:#9146FF;}
+
+
+
 /* RESPONSIVE */
 
 @media(max-width:500px){
