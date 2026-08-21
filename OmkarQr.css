@@ -114,25 +114,92 @@ body {
 }
 
 /* PLATFORM COLORS */
-.phone { background: #2ecc71; }
-.snapchat { background: #fffc00; color: black; }
-.instagram { background: #e1306c; }
-.telegram { background: #0088cc; }
-.youtube { background: #ff0000; }
-.twitter { background: #000; }
-.github { background: #24292e; }
-.discord { background: #5865f2; }
-.threads { background: #000; }
-.linkedin { background: #0a66c2; }
-.upi { background: #ffa600; }
-.email { background: #c0392b; }
-.paypal { background: #003087; }
-.reddit { background: #ff4500; }
-.pinterest { background: #e60023; }
-.twitch { background: #9146ff; }
-.outlook { background: #0072c6; }
-.indeed { background: #003a9b; }
-.website{background-color: #0105ff;}
+
+.phone {
+    background: #2ecc71;
+}
+
+.snapchat {
+    background: #fffc00;
+    color: #000000;
+}
+
+.instagram {
+    background:
+        linear-gradient(
+            45deg,
+            #feda75,
+            #fa7e1e,
+            #d62976,
+            #962fbf,
+            #4f5bd5
+        );
+}
+
+.telegram {
+    background: #0088cc;
+}
+
+.youtube {
+    background: #ff0000;
+}
+
+.twitter {
+    background: #000000;
+}
+
+.github {
+    background: #24292e;
+}
+
+.discord {
+    background: #5865f2;
+}
+
+.threads {
+    background: #000000;
+}
+
+.linkedin {
+    background: #0a66c2;
+}
+
+.upi {
+    background: #ffa600;
+}
+
+.email {
+    background: #c0392b;
+}
+
+.paypal {
+    background: #003087;
+}
+
+.reddit {
+    background: #ff4500;
+}
+
+.pinterest {
+    background: #e60023;
+}
+
+.twitch {
+    background: #9146ff;
+}
+
+.outlook {
+    background: #0072c6;
+}
+
+.indeed {
+    background: #003a9b;
+}
+
+.website {
+    background: #0105ff;
+}
+
 
 /* INTRO OVERLAY */
 .container {
