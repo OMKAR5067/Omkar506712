@@ -1,169 +1,171 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Omkar Profile</title>
-
+<link rel="icon" type="image/jpeg" href="OmkarQr3.jpeg">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <link rel="stylesheet" href="OmkarQr.css">
-
-<link rel="icon" type="image/png" href="OmkarQr3.jpeg">
-
-<link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
-
-  <!-- GSAP CDN -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
 </head>
+<body>
 
-<body  >
+<canvas id="stars" aria-hidden="true"></canvas>
 
-<div class="alert-box" id="alertBox">
-  ✔ Card scanned successfully
-</div>
+<div class="container">
 
-    <div class="container">
-
-  <div class="card" id="card">
+        <div class="card" id="card">
     
-    <!-- FRONT -->
-    <div class="card-face front">
-      <img src="front.jpeg" alt="Front Card">
-    </div>
+          <!-- FRONT -->
+          <div class="card-face front"><img src="front.jpeg" alt="Front Card"></div>
+          <!-- BACK -->
+          <div class="card-face back"><img src="back.jpg" alt="Back Card"></div>
 
-    <!-- BACK -->
-    <div class="card-face back">
-      <img src="back.jpg" alt="Back Card">
-    </div>
+        </div>
 
+</div>
+
+<main class="page">
+  <header class="hero">
+    <video autoplay muted loop playsinline class="bg-video"><source src="OmkarQr1.mp4" type="video/mp4"></video>
+    <button class="icon-btn theme" id="theme" type="button" aria-label="Change theme"><i class="fas fa-circle-half-stroke"></i></button>
+    <div class="avatar"><span>OP</span><img src="OmkarQr3.jpeg" alt="Omkar Patil"></div>
+    <h1 id="name" >Omkar Patil</h1>
+    <p class="handle">@Omkar_patil_5067</p>
+    <p class="typed" id="typed" aria-live="off">Welcome to my contact page.</p>
+    <p class="intro-text">Hello! I’m Omkar Patil. Here you’ll find multiple ways to get in touch with me. Feel free to reach out through any of the platforms below.</p>
+    <div class="actions">
+      <button type="button" id="save"><i class="fas fa-address-book"></i> Save contact</button>
+      <button type="button" id="share"><i class="fas fa-share-nodes"></i> Share</button>
+    </div>
+  </header>
+
+  <section class="panel platforms">
+    <h2>Platforms</h2>
+    <input id="search" type="search" placeholder="Search platforms  ( press / )" aria-label="Search platforms">
+    <div class="filters" role="group" aria-label="Filter">
+      <button type="button" class="on" data-filter="all">All</button>
+      <button type="button" data-filter="connect">Contact</button>
+      <button type="button" data-filter="social">Social</button>
+      <button type="button" data-filter="work">Work</button>
+      <button type="button" data-filter="pay">Pay</button>
+    </div>
+    <div class="grid" id="grid">
+      <a class="tile" style="--c:#2ecc71" href="tel:+917400410039" data-group="connect" data-handle="+91 74004 10039" data-info="Call me directly." data-action="Call now">
+        <i class="fas fa-phone" aria-hidden="true"></i><span>Phone</span>
+      </a>
+      <a class="tile" style="--c:#fffc00" href="https://www.snapchat.com/add/omkarpatil5067?share_id=hwhZw281WGQ&amp;locale=en-GB" target="_blank" rel="noopener noreferrer" data-group="social" data-handle="omkarpatil5067" data-info="Add me as a friend for snaps and stories." data-action="Add friend">
+        <i class="fab fa-snapchat" aria-hidden="true"></i><span>Snapchat</span>
+      </a>
+      <a class="tile" style="--c:#e1306c" href="https://www.instagram.com/omkar_5067_/" target="_blank" rel="noopener noreferrer" data-group="social" data-handle="@omkar_5067_" data-info="Photos, reels and stories." data-action="Open profile">
+        <i class="fab fa-instagram" aria-hidden="true"></i><span>Instagram</span>
+      </a>
+      <a class="tile" style="--c:#29a9eb" href="https://t.me/omkar5067" target="_blank" rel="noopener noreferrer" data-group="connect" data-handle="@omkar5067" data-info="Send me a message on Telegram." data-action="Message">
+        <i class="fab fa-telegram" aria-hidden="true"></i><span>Telegram</span>
+      </a>
+      <a class="tile" style="--c:#ff3b30" href="https://www.youtube.com/@Omkar_Patil_Trys" target="_blank" rel="noopener noreferrer" data-group="social" data-handle="@Omkar_Patil_Trys" data-info="My video channel." data-action="Watch channel">
+        <i class="fab fa-youtube" aria-hidden="true"></i><span>YouTube</span>
+      </a>
+      <a class="tile" style="--c:#8b98a5" href="https://x.com/Omkar5067" target="_blank" rel="noopener noreferrer" data-group="social" data-handle="@Omkar5067" data-info="Short posts and updates on X." data-action="View posts">
+        <i class="fab fa-x-twitter" aria-hidden="true"></i><span>Twitter</span>
+      </a>
+      <a class="tile" style="--c:#a78bfa" href="https://github.com/OMKAR5067" target="_blank" rel="noopener noreferrer" data-group="work" data-handle="OMKAR5067" data-info="My code and projects." data-action="See code">
+        <i class="fab fa-github" aria-hidden="true"></i><span>GitHub</span>
+      </a>
+      <a class="tile" style="--c:#5865f2" href="https://discord.com/channels/1230453186502983731/1230453186502983734" target="_blank" rel="noopener noreferrer" data-group="connect" data-handle="Server channel" data-info="Chat with me on Discord." data-action="Open Discord">
+        <i class="fab fa-discord" aria-hidden="true"></i><span>Discord</span>
+      </a>
+      <a class="tile" style="--c:#d9d9d9" href="https://www.threads.com/@omkar_5067_?xmt=AQF0PkYKA-SmIijd423gBitmqZsrPp2hQzE-j5W3A1pXdqY" target="_blank" rel="noopener noreferrer" data-group="social" data-handle="@omkar_5067_" data-info="Conversations and quick thoughts." data-action="Open Threads">
+        <i class="fab fa-threads" aria-hidden="true"></i><span>Threads</span>
+      </a>
+      <a class="tile" style="--c:#3b9cff" href="https://www.linkedin.com/in/omkar-patil-6253803b3/" target="_blank" rel="noopener noreferrer" data-group="work" data-handle="Omkar Patil" data-info="My professional profile." data-action="Connect">
+        <i class="fab fa-linkedin" aria-hidden="true"></i><span>LinkedIn</span>
+      </a>
+      <a class="tile" style="--c:#ffa600" href="upi://pay?pa=7400410039@fam" data-group="pay" data-handle="7400410039@fam" data-info="Pay by UPI. Opens a UPI app on your phone." data-action="Pay with UPI">
+        <i class="fas fa-wallet" aria-hidden="true"></i><span>FamPay</span>
+      </a>
+      <a class="tile" style="--c:#ff6b5b" href="mailto:omkarpatil5067@gmail.com" data-group="connect" data-handle="omkarpatil5067@gmail.com" data-info="Write to my Gmail inbox." data-action="Write email">
+        <i class="fas fa-envelope" aria-hidden="true"></i><span>Email</span>
+      </a>
+      <a class="tile" style="--c:#2f80ed" href="https://www.paypal.com/paypalme/omkarpatil5067" target="_blank" rel="noopener noreferrer" data-group="pay" data-handle="paypalme/omkarpatil5067" data-info="Send a payment through PayPal." data-action="Open PayPal">
+        <i class="fab fa-paypal" aria-hidden="true"></i><span>PayPal</span>
+      </a>
+      <a class="tile" style="--c:#ff5a1f" href="https://www.reddit.com/user/OMKAR_PATIL_5067/" target="_blank" rel="noopener noreferrer" data-group="social" data-handle="u/OMKAR_PATIL_5067" data-info="Posts and comments." data-action="View profile">
+        <i class="fab fa-reddit" aria-hidden="true"></i><span>Reddit</span>
+      </a>
+      <a class="tile" style="--c:#ff2d55" href="https://pin.it/3VL8mRalk" target="_blank" rel="noopener noreferrer" data-group="social" data-handle="My pins" data-info="Boards and ideas I save." data-action="View boards">
+        <i class="fab fa-pinterest" aria-hidden="true"></i><span>Pinterest</span>
+      </a>
+      <a class="tile" style="--c:#9146ff" href="https://www.twitch.tv/omkar_6067" target="_blank" rel="noopener noreferrer" data-group="social" data-handle="omkar_6067" data-info="Live streams." data-action="Watch">
+        <i class="fab fa-twitch" aria-hidden="true"></i><span>Twitch</span>
+      </a>
+      <a class="tile" style="--c:#00a2ed" href="mailto:omkarpatil5067@outlook.com" data-group="connect" data-handle="omkarpatil5067@outlook.com" data-info="Write to my Outlook inbox." data-action="Write email">
+        <i class="fas fa-envelope" aria-hidden="true"></i><span>Outlook</span>
+      </a>
+      <a class="tile" style="--c:#6f8cff" href="https://in.indeed.com/p/omkar-patil-1a2b3c4d5e6f7g8h9i0j" target="_blank" rel="noopener noreferrer" data-group="work" data-handle="Omkar Patil" data-info="My job profile and resume." data-action="View resume">
+        <i class="fas fa-briefcase" aria-hidden="true"></i><span>Indeed</span>
+      </a>
+      <a class="tile" style="--c:#00e5c0" href="https://omkar5067.github.io/Ompa/" target="_blank" rel="noopener noreferrer" data-live="1" data-group="work" data-handle="omkar5067.github.io/Ompa" data-info="My personal website, shown live below." data-action="Visit site">
+        <i class="fas fa-globe" aria-hidden="true"></i><span>Website</span>
+      </a>
+    </div>
+    <p class="empty" id="empty" hidden>No platform matches that search.</p>
+  </section>
+
+  <section class="panel education">
+    <h2>Education</h2>                
+    <ol class="timeline" id="timeline">
+
+      <!--CURRENT COLLEGE -->
+      <li tabindex="0">
+        <small>Current College · Start year : 2026 – Present</small>
+        <h3>Datta Meghe College Of Engineering,Airoli</h3>
+        <p>Course : Mechanical Engineering </p>
+        <div class="more"><div>
+            <p>Currently pursuing my degree in Mechanical Engineering. Engaged in various projects and activities related to my field of study.</p>
+        </div></div>
+      </li>
+
+      <!-- PREVIOUS COLLEGE -->
+      <li tabindex="0">
+        <small>Previous College · Start year : 2024 – End year : 2026</small>
+        <h3> S.D.M College Badlapur</h3>
+        <p>Course: 11th-12th Maharshtra Board / stream: Science</p>
+        <div class="more"><div>
+            <p>Completed my higher secondary education with a focus on science subjects.</p>
+        </div></div>
+      </li>
+
+      <!-- SCHOOLING -->
+      <li tabindex="0">
+        <small>Schooling · Start year : 2015 – End year : 2024</small>
+        <h3>St.Anthony Convent Higher Secondary School , Badlapur</h3>
+        <p>Board : Maharashtra State Board / standard : 10th</p>
+        <div class="more"><div>
+            <p>Completed my schooling with a strong foundation in various subjects, preparing me for higher education.</p>
+        </div></div>
+      </li>
+
+      <!-- END OF EDUCATION -->
+    </ol>
+  </section>
+</main>
+
+<div class="backdrop" id="backdrop" hidden></div>
+<aside class="preview" id="preview" hidden aria-label="Preview">
+  <button type="button" class="icon-btn close" id="close" aria-label="Close preview"><i class="fas fa-xmark"></i></button>
+  <div class="p-head"><i id="pIcon"></i><div><strong id="pName"></strong><small id="pHandle"></small></div></div>
+  <p id="pInfo"></p>
+  <div class="live" id="pLive" hidden></div>
+  <div class="p-actions">
+    <a id="pOpen"></a>
+    <button type="button" id="pCopy">Copy</button>
   </div>
+</aside>
 
-</div>
-
-<div class="main-card">
-
-<!-- HEADER -->
-
-<div class="header">
-
-<video autoplay muted loop class="bg-video">
-<source src="OmkarQr1.mp4" type="video/mp4">
-</video>
-
-<div class="header-content">
-
-<img src="OmkarQr3.jpeg" class="profile">
-
-<div class="description">
-
-<h2>Omkar Patil</h2>
-<p>
-@Omkar_patil_5067<br>
-   Hello! I’m Omkar Patil. Welcome to the Contact section. Here, you’ll find multiple ways to get in touch with me. Feel free to reach out through any of the platforms listed below. <hr> 
-</p>
-
-
-</div>
-
-</div>
-
-</div>
-
-<!-- CONTACT SECTION -->
-
-<div class="contact-section">
-
-  <h3>Platforms</h3>
-
-<div class="contact-grid">
-
-<a href="tel:+917400410039" class="btn phone">
-<i class="fas fa-phone"></i> Phone
-</a>
-
-<a href="https://www.snapchat.com/add/omkarpatil5067?share_id=hwhZw281WGQ&locale=en-GB" class="btn snapchat">
-<i class="fab fa-snapchat"></i> Snapchat
-</a>
-
-<a href="https://www.instagram.com/omkar_5067_/" class="btn instagram">
-<i class="fab fa-instagram"></i> Instagram
-</a>
-
-<a href="https://t.me/omkar5067" class="btn telegram">
-<i class="fab fa-telegram"></i> Telegram
-</a>
-
-<a href="https://www.youtube.com/@Omkar_Patil_Trys" class="btn youtube">
-<i class="fab fa-youtube"></i> YouTube
-</a>
-
-<a href="https://x.com/Omkar5067" class="btn twitter">
-<i class="fab fa-x-twitter"></i> Twitter
-</a>
-
-<a href="https://github.com/OMKAR5067" class="btn github">
-<i class="fab fa-github"></i> GitHub
-</a>
-
-<a href="https://discord.com/channels/1230453186502983731/1230453186502983734 " class="btn discord">
-<i class="fab fa-discord"></i> Discord
-</a>
-
-<a href=" https://www.threads.com/@omkar_5067_?xmt=AQF0PkYKA-SmIijd423gBitmqZsrPp2hQzE-j5W3A1pXdqY" class="btn threads">
-<i class="fab fa-threads"></i> Threads
-</a>
-
-<a href="https://www.linkedin.com/in/omkar-patil-6253803b3/" class="btn linkedin">
-<i class="fab fa-linkedin"></i> LinkedIn
-</a>
-
-<a href="upi://pay?pa=7400410039@fam"  class="btn upi">
-<i class="fas fa-wallet"></i> FamPay
-</a>
-
-<a href="mailto:omkarpatil5067@gmail.com" class="btn email">
-<i class="fas fa-envelope"></i> Email
-</a>
-
-<a href="https://www.paypal.com/paypalme/omkarpatil5067" class="btn paypal">
-<i class="fab fa-paypal"></i> PayPal
-</a>
-
-<a href="https://www.reddit.com/user/OMKAR_PATIL_5067/" class="btn reddit">
-<i class="fab fa-reddit"></i> Reddit
-</a>
-
-<a href="https://pin.it/3VL8mRalk" class="btn pinterest">
-<i class="fab fa-pinterest"></i> Pinterest
-</a>
-
-<a href="https://www.twitch.tv/omkar_6067" class="btn twitch">
-<i class="fab fa-twitch"></i> Twitch
-</a>
-
-<a href="mailto:omkarpatil5067@outlook.com" class="btn outlook">
-<i class="fas fa-envelope"></i> Outlook
-</a>
-
-<a href="https://in.indeed.com/p/omkar-patil-1a2b3c4d5e6f7g8h9i0j" class="btn indeed">
-<i class="fas fa-briefcase"></i> Indeed
-</a>
-
-<a  href="https://omkar5067.github.io/Ompa/" class="btn website"
-target="_blank" rel="noopener noreferrer" aria-label="Open website">
-<i class="fas fa-globe"></i> <span>Website</span> </a>
-
-</div>
-
-</div>
-
-</div>
+<div class="toast" id="toast" role="status"></div>
 
 <script src="OmkarQr.js"></script>
-
 </body>
 </html>
